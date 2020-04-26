@@ -163,7 +163,16 @@
 ## Target Hardware
 
 
-## Development hardware and software, including Game Engine
+## Development 
+
+
+### Hardware 
+
+
+### Software 
+
+
+#### Game Engine
 
 
 ## Network requirements
