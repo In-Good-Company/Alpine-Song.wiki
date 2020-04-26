@@ -1,5 +1,3 @@
-# Table of Contents
-
 # [Game Overview](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Overview) 
 
 ## [Game Concept](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Concept) 
