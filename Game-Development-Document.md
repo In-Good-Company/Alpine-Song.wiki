@@ -82,28 +82,28 @@
 ## Gameplay
 
 
-## Game Progression
+### Game Progression
 
 
-## Challenge Structure
+### Challenge Structure
 
 
-## Puzzle Structure
+### Puzzle Structure
 
 
-## Objectives  
+### Objectives  
 
 
-## Play Flow
+### Play Flow
 
 
-# Mechanics
+## Mechanics
 
 
-## Physics
+### Physics
 
 
-## Movement
+### Movement
 
 
 ### Objects
@@ -115,34 +115,34 @@
 ### Combat
 
 
-## Economy
+### Economy
 
 
-## Screen Flow 
+### Screen Flow 
 
 
-## Game Options
+### Game Options
 
 
-## Replaying and Saving (if any)
+### Replaying and Saving (if any)
 
 
-## Cheats and Easter Eggs
+### Cheats and Easter Eggs
 
 
-# Interface
+### Interface
 
 
-## Visual System
+### Visual System
 
 
-## Operation of Interactive Objects
+### Operation of Interactive Objects
 
 
-## Physical touch 
+### Physical touch 
 
 
-## Control System
+### Control System
 
 
 # Story, Setting and Character
@@ -186,3 +186,14 @@
 
 ### Prototype 
 
+
+## Team
+
+
+### Hierarchy
+
+
+### Production Tools
+
+
+### Agile Work Flow
