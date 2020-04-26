@@ -8,7 +8,7 @@
 ### Style
 ### Reference Game Art Styles
 ## Vocabulary
-## Naming Conventions (for files)
+## Naming Conventions
 # Gameplay and  Mechanics 
 ## Gameplay
 ### Game Progression
@@ -38,7 +38,9 @@
 ## Characters 
 # Technical
 ## Target Hardware
-## Development hardware and software, including Game Engine
+## Development 
+### Hardware
+### Software 
 ## Network requirements
 # Production
 ## Timeline
