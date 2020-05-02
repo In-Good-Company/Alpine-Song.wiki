@@ -1,4 +1,4 @@
-# [Game Overview](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Overview) 
+# Game Overview
 
 ## [Game Concept](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Concept) 
 
