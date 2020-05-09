@@ -1,4 +1,4 @@
-## [Game Concept](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Concept) 
+## [Game Concept](https://github.com/In-Good-Company/Alpine-Song/wiki/Game-Development-Document) 
 * [Genre](https://github.com/In-Good-Company/Alpine-Song/wiki/Genre) 
 * [Target Audience](https://github.com/In-Good-Company/Alpine-Song/wiki/Target_Audience) 
 * [Game Flow Summary](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Flow_Summary)
