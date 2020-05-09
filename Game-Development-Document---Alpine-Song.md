@@ -118,7 +118,7 @@ Conceptual Artist - Kelli Wilson
 3D Animator - Theyah Moon
 
 Engineer - Alexander Dauenhauer
-Programmer - Damon 
+Programmer - Damon Smith
 Programmer - Dasha Moyer
 
 Sound Design - DC
