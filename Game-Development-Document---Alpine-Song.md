@@ -1,10 +1,14 @@
 # Game Overview
 
-## [Game Concept](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Concept) 
+## Game Concept
+You are a milk maid in the high mountains of Central Europe. You need to bring your 2 cows, as well as the cows of your neighbors from the high summer pastures to the winter pastures in the lowland. Along the way you get your cows around obstetrical, keep them from constantly being distractions, and stop them from spooking every time they see a goose. At your disposal are a cattle dog, a stick, some rope, and your alluring voice. 
 
 ## [Genre](https://github.com/In-Good-Company/Alpine-Song/wiki/Genre) 
+Alpine Song is a simple mobile, puzzle game. Use logic and your limited tools to accomplish simple tasks that may be more complex than they appear.
 
 ### [Target Audience](https://github.com/In-Good-Company/Alpine-Song/wiki/Target_Audience) 
+Children - ages 8-14, Women - ages 24-50, people who like cute and calming games. 
+Similar target audience as Fe, Untitled Goose Game, and That Game Company.
 
 ### [Game Flow Summary](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Flow_Summary)
 
@@ -105,6 +109,20 @@
 ## [Team](https://github.com/In-Good-Company/Alpine-Song/wiki/Team) 
 
 ### [Hierarchy](https://github.com/In-Good-Company/Alpine-Song/wiki/Hierarchy) 
+Team Lead - Alexander Dauenhauer
+Production/Admin - Theyah Moon
+
+Art Coordinator - Theyah Moon
+Conceptual Artist - Kelli Wilson
+3D Artist - Kelli Wilson
+3D Animator - Theyah Moon
+
+Engineer - Alexander Dauenhauer
+Programmer - Damon 
+Programmer - Dasha Moyer
+
+Sound Design - DC
+Original Sound Track - Henry Frigon
 
 ### [Production Tools](https://github.com/In-Good-Company/Alpine-Song/wiki/Production_Tools) 
 
