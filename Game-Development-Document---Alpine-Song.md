@@ -106,7 +106,7 @@ Similar target audience as Fe, Untitled Goose Game, and That Game Company.
 
 ### [Prototype](https://github.com/In-Good-Company/Alpine-Song/wiki/Prototype) 
 
-## [Team](https://github.com/In-Good-Company/Alpine-Song/wiki/Hierarchy) 
+## Team
 ### Management
 
 Team Lead - Alexander Dauenhauer
@@ -144,13 +144,13 @@ danialcopeland@gmail.com
 Original Sound Track - Henry Frigon
 Frigon.henry@gmail.com
 
-### [Production Tools](https://github.com/In-Good-Company/Alpine-Song/wiki/Production_Tools) 
+### Production Tools 
 * Repository - GitHub
 * Documentation - Wiki
 * Project Assignments - Kanban - GitHub Projects
 * Bug Tracking - GitHub Projects
 
-### [Agile Work Flow](https://github.com/In-Good-Company/Alpine-Song/wiki/Agile_Work_Flow) 
+### Agile Work Flow
 #### Requirements
 * Determine the required workload
 * Determine the due dates
