@@ -174,8 +174,6 @@ A secondary developer takes on functions, components, and mechanics.
 * Notes are compiled into tasks and are incorporated into the following week's tasks
 #### Delivery
 * At the end of each milestone a delivery will be compiled and built
-* Milestones will be listed below:
-
-
+* Milestones listed above
 #### Further Development and Feedback
 There will be a 3 week turnaround between final deliveries and feedback on bugs and issues before moving on to the next milestone
