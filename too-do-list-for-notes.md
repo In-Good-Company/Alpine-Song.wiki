@@ -48,4 +48,3 @@ Kelli - environmental modeling
 -we're going to need a garden area
 -where is the evening coral?
 
-Animation - Cows, PC, sheep, geese, other characters - Learn to do it in Blender and other software
