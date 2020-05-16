@@ -74,6 +74,6 @@ You Set Up Camp.
 
 Matte paintings of it snow covering the mountain and rain in the glen.
 
-#### Day 4 - not fully planned but I had an idea for an intro
+#### Day 5 - not fully planned but I had an idea for an intro
 
 You wake up, pack up the camp. Count your cows. All cows are present. You lead them back to the path and just as you come onto the path the Shepherd and ALL his sheep. You are annoyed because he could have totally brought his fat cow down to you instead of making you come to him. -_- 
