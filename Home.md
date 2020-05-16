@@ -6,17 +6,17 @@ If you're a little quirky and have a love both adorable things and the macabre, 
 
 Here on this Wiki is all the documentation for the Alpine-Song.
 
-Theyah needs to insert a guide to how to navigate the Wiki
+_Theyah needs to insert a guide to how to navigate the Wiki_
 
 Be sure to follow your assignments in the Projects section.
 
-Theyah needs to insert a guide to how to use the Projects section
+_Theyah needs to insert a guide to how to use the Projects section_
 
 If you're a programmer, be sure to keep track of what needs working on under Issues.
 
-Theyah needs to insert a guidde for using the Issue Tracker
+_Theyah needs to insert a guidde for using the Issue Tracker_
 
-Theyah is still working on how to use the Actions sections
+_Theyah is still working on how to use the Actions sections_
 
 [Link to Google Drive](https://drive.google.com/open?id=1nAvZXESKHLQzg_u27rVBlJOFHQd-UnwP)
 
