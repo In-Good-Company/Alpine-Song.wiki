@@ -1,6 +1,6 @@
 # Game Overview
 
-##### Table of Contents  
+##### Table of Contents  (I'm working on it)
 [Headers](#headers)  
 [Emphasis](#emphasis)  
 ...snip...    
@@ -58,7 +58,8 @@ You call to it. The cow notices your call, but goes back to what its doing. You 
 
 There are geese at the lake. You do not currently have anything to deal with the geese, other than to shoo them away. (Geese get angry when you do this and chase you). You eventually figure out that you can call your cow to go around the geese. You take the cow back up to your pasture.
 
-Up in your garden (which is all fallow at this point in the season) you hear 2 different people calling you from 2 different directions.
+#### Day 1 - task 2
+Up in your garden (which is all fallow at this point in the season) you hear 2 different people calling you from 2 different directions. You only have the time to visit one of the callers that day.
 
 ## Mechanics
 
