@@ -1,104 +1,68 @@
 # Game Overview
-Table of Contents:
-* [Genre](##Game-Concept) 
-* [Target Audience](###Target-Audience) 
-* [Game Flow Summary](###Game-Flow-Summary)
-* [Login Screen](###Login-Screen) 
-* [Look and Feel](###Look_and_Feel) 
-* [Style](###Style) 
-* [Reference Art](###Reference_Art) 
-* [Vocabulary](##Vocabulary)
-* [Naming Conventions](##Naming_Conventions) 
-* [Art](###Art) 
-* [Programming](###Naming_Programming) 
-* [Gameplay and Mechanics](#Gameplay_and_Mechanics) 
-* [Gameplay](##Gameplay) 
-* [Game Progression](###Game_Progression) 
-* [Challenge Structure](###Challenge_Structure) 
-* [Puzzle Structure](###Puzzle_Structure) 
-* [Objectives](###Objectives) 
-* [Play Flow](###Play_Flow) 
-* [Mechanics](##Mechanics) 
-* [Physics](###Physics) 
-* [Movement](###Movement) 
-* [Objects](###Objectives) 
-* [Actions](###Actions) 
-* [Combat](###Combat) 
-* [Economy](###Economy) 
-* [Screen Flow](###Screen_Flow) 
-* [Game Options](###Game_Options) 
-* [Replaying and Saving](###Replaying_and_Saving) - if any
-* [Cheats and Easter Eggs](###Cheats_and_Easter_Eggs) 
-* [Interface](###Interface) 
-* [Visual System](###Visual_System) 
-* [Operation of Interactive Objects](###Operation_of_Interactive_Objects)
-* [Physical Touch](###Physical_Touch) 
-* [Control Systems](Control_System) 
-* [Story, Setting, and Character](#Story_Setting_Character) 
-* [Setting](###Setting) 
-* [Game World](###Game_World) 
-* [Characters](###Characters) 
-* [Technical](#Technical) 
-* [Target Hardware](###Target_Hardward) 
-* [Development](##Development) 
-* [Hardware](###Hardware) 
-* [Software](###Software) 
-* [Network Requirements](###Network_Requirements) 
-* [Production](#Production) 
-* [Timeline](##Timeline) 
-* [Pre-Production](###Pre-Production) 
-* [Vertical Slice](###Vertical_Slice) 
-* [Tutorial](###Tutorial) 
-* [Prototype](###Prototype)  
-* [Team](##Hierarchy) 
-* [Production Tools](###Production_Tools) 
-* [Agile Work Flow](###Agile_Work_Flow) 
+
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
 
 ## Game Concept
 You are a milk maid in the high mountains of Central Europe. You need to bring your 2 cows, as well as the cows of your neighbors from the high summer pastures to the winter pastures in the lowland. Along the way you get your cows around obstetrical, keep them from constantly being distractions, and stop them from spooking every time they see a goose. At your disposal are a cattle dog, a stick, some rope, and your alluring voice. 
 
-## [Genre](https://github.com/In-Good-Company/Alpine-Song/wiki/Genre) 
+## Genre
 Alpine Song is a simple mobile, puzzle game. Use logic and your limited tools to accomplish simple tasks that may be more complex than they appear.
 
-### [Target Audience](https://github.com/In-Good-Company/Alpine-Song/wiki/Target_Audience) 
+### Target Audience
 Children - ages 8-14, Women - ages 24-50, people who like cute and calming games. 
 Similar target audience as Fe, Untitled Goose Game, and That Game Company.
 
-### [Game Flow Summary](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Flow_Summary)
+### Game Flow Summary
 
-### [Login Screen](https://github.com/In-Good-Company/Alpine-Song/wiki/Login_Screen) 
+### Login Screen
 
-### [Look and Feel](https://github.com/In-Good-Company/Alpine-Song/wiki/Look_and_Feel) 
+### Look and Feel
 
-### [Style](https://github.com/In-Good-Company/Alpine-Song/wiki/Style) 
+### Style
 
-### [Reference Art](https://github.com/In-Good-Company/Alpine-Song/wiki/Reference_Art) 
+### Reference Art
 
-## [Vocabulary](https://github.com/In-Good-Company/Alpine-Song/wiki/Vocabulary)
+## Vocabulary
 
-## [Naming Conventions](https://github.com/In-Good-Company/Alpine-Song/wiki/Naming_Conventions) 
+## Naming Conventions
 
-### [Art](https://github.com/In-Good-Company/Alpine-Song/wiki/Naming_Art) 
+### Art
 
-### [Programming](https://github.com/In-Good-Company/Alpine-Song/wiki/Naming_Programming) 
+### Programming
 
-# [Gameplay and Mechanics](https://github.com/In-Good-Company/Alpine-Song/wiki/Gameplay_and_Mechanics) 
+# Gameplay and Mechanics
 
-## [Gameplay](https://github.com/In-Good-Company/Alpine-Song/wiki/Gameplay) 
+## Gameplay
 
-### [Game Progression](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_Progression) 
+### Game Progression
 
-### [Challenge Structure](https://github.com/In-Good-Company/Alpine-Song/wiki/Challenge_Structure) 
+### Challenge Structure
 
-### [Puzzle Structure](https://github.com/In-Good-Company/Alpine-Song/wiki/Puzzle_Structure) 
+### Puzzle Structure
 
-### [Objectives](https://github.com/In-Good-Company/Alpine-Song/wiki/Objectives) 
+### Objectives
 
-### [Play Flow](https://github.com/In-Good-Company/Alpine-Song/wiki/Play_Flow) 
+### Play Flow
 
-## [Mechanics](https://github.com/In-Good-Company/Alpine-Song/wiki/Mechanics) 
+#### Day 1 - task 1 (mechanics necessary for Vertical Slice in this section)
+Milk Maid (MM) wakes up and exits her house and goes out into her garden. (Morning wake up music is playing.) There is one cow in the pasture by the house, but your other cow has wandered out through the open gate (this is a frequent occurrence). You have to go find the cow.
 
-### [Physics](https://github.com/In-Good-Company/Alpine-Song/wiki/Physics) 
+You go through the open pasture gate (more active music starts playing) and out to a hilly vista - a sloping grass hill that leads down to a lake with sparse trees. Your other cow is down there.
+
+You call to it. The cow notices your call, but goes back to what its doing. You have to call several times to convince it that you mean business. Eventually the cow starts to trot over, but it has to go past the lake. 
+
+There are geese at the lake. You do not currently have anything to deal with the geese, other than to shoo them away. (Geese get angry when you do this and chase you). You eventually figure out that you can call your cow to go around the geese. You take the cow back up to your pasture.
+
+Up in your garden (which is all fallow at this point in the season) you hear 2 different people calling you from 2 different directions.
+
+## Mechanics
+
+### Physics 
 
 ### [Movement](https://github.com/In-Good-Company/Alpine-Song/wiki/Movement) 
 
@@ -137,6 +101,9 @@ Similar target audience as Fe, Untitled Goose Game, and That Game Company.
 ### [Characters](https://github.com/In-Good-Company/Alpine-Song/wiki/Characters) 
 
 # [Technical](https://github.com/In-Good-Company/Alpine-Song/wiki/Technical) 
+
+(excerpt from Alex, to be edited)
+Ok so I've come up with a better plan for the merging situation. There's simply too much data for the scene to merge together. However, prefab, data, scripts, wwise shit is easily transferable into other scenes. Working in separate branches can work the exact same as always. However the difference is that what will be imported into master will only be the prefabs that we put together to then be hooked up into the master once their in. Not a big deal since I doubt there gana be a whole hell of alot of things that directly mess with scene data. This does mean though documentation in github and in the code is gana be a big priority to those who need to integrate stuff into the master drive. This also means that we will be using the master as a staging area for all the stuff and since we can test stuff with stashes before integration, pull requests are going to be a bigger factor in our pipeline. About once a month or so I plan on rebasing the project, which means it clears the history and keeps everything clean. Let me know if yall have questions
 
 ### [Target Hardware](https://github.com/In-Good-Company/Alpine-Song/wiki/Target_Hardward) 
 
