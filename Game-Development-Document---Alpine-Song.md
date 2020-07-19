@@ -33,6 +33,7 @@ Low Poly, flat color blocks
 ![art sampled from Il Anisimov](https://cdna.artstation.com/p/assets/images/images/001/633/864/large/il-anisimov-girlwithabow.jpg?1449837008)
 
 ## Vocabulary
+Kulning - A Swedish herding call designed to carry over long distances - similar to Laling or Yodling in original purpose
 
 ## Naming Conventions
 
@@ -159,9 +160,39 @@ You wake up, pack up the camp. Count your cows. All cows are present. You lead t
 
 ### [Setting](https://github.com/In-Good-Company/Alpine-Song/wiki/Setting) 
 
+The game starts in a small Alpine settlement that only runs during the short Summer months. We are quickly plowing through Autumn, and Winter is almost here. The settlement is in the midst of packing and preparing to take their Summer bounty down the narrow winding path to the warmer Winter valley. The player character is the primary cattle farmer and is in charge of getting the settlement's collective cows down to the valley. This will be your first year making it down the mountain alone.
+
 ### [Game World](https://github.com/In-Good-Company/Alpine-Song/wiki/Game_World) 
 
+The game is set in a history-like fantasy world reminiscent of Central and Northern Europe. While there are many articles of clothing, building construction, and other aesthetic things that have been inspired by real European folk culture, this is a fantasy world meant only to evoke the sense of old-world, folk-peoples of Europe. 
+
+There are certain fantastical, fairy/folktale-like elements to this game that add to the atmospheric sense of wonder.
+
 ### [Characters](https://github.com/In-Good-Company/Alpine-Song/wiki/Characters) 
+
+* Milk Maid - This is the Player Character. The Player will be able to name their character to their own liking. She lives with her Great Aunt Ilsa and Great Uncle Otto who are training her to take over when they become too old to make the long trek up the mountain. 
+
+* Aunty Ilsa - The aging woman you live with whom you've known your whole life. She's taught you everything you know. Normally she's a bright ray of sun,  but mere weeks before you intend to start the trek back down the mountain she falls gravely ill. As the day designated to leave draws closer and the leaves of the larches brighten to gold and fall to the ground, Uncle Otto decides that they need to leave early to beat the first Winter storm.
+
+* Uncle Otto - Uncle Otto is your grandfather's brother. He's raised these cattle since he was a boy. His - your - family have lived in this mountain valley for countless generations. It's the only life he knows. He worships the old gods, or at least reveres them enough to fear them, as do most of the villagers. He's a kind man, if a little stuck in his ways, and he has an excellent sense of humor.
+
+* The Shepherd Boy  - 
+
+* The Weaver - 
+
+* The Woodsman - 
+
+* The Millers - 
+
+* The Farmer - 
+
+* The Farmer's Daughter - 
+
+* The Farmer's Wife - 
+
+* The Forest Folk - Small spirit creatures. They come in a variety of forms and range from helpful to tricksey, but they do no one great harm. Treat them with kindness and reverence and you may make an unlikely friend.
+
+* The Winter's Hunt - A great snow storm precedes them, a council of winter-gods that roam the roads from the onset of the first snow to midwinter. The only thing any man can tell is: When the snow falls, keep clear of the roads.
 
 # [Technical](https://github.com/In-Good-Company/Alpine-Song/wiki/Technical) 
 
