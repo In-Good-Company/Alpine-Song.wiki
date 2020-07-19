@@ -24,8 +24,13 @@ Similar target audience as Fe, Untitled Goose Game, and That Game Company.
 ### Look and Feel
 
 ### Style
+Low Poly, flat color blocks
+
 
 ### Reference Art
+![image reference for art style, asymmetrical structures, chunky shapes, flat textures](https://i.pinimg.com/564x/d2/3a/d5/d23ad5b588d6150907b503911ec0f535.jpg)
+![art samples from phoenix-feng](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1326dc40-0d9b-485c-9eb8-38ec93101cc4/d42f9fs-1104543f-c148-4a00-9ac7-d6fcd51bc7da.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvMTMyNmRjNDAtMGQ5Yi00ODVjLTllYjgtMzhlYzkzMTAxY2M0XC9kNDJmOWZzLTExMDQ1NDNmLWMxNDgtNGEwMC05YWM3LWQ2ZmNkNTFiYzdkYS5qcGcifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.qIaqpUiEPwF9nhQzIGqiO2wi5r5JQNY0kXFQAWUk3zU)
+![art sampled from Il Anisimov](https://cdna.artstation.com/p/assets/images/images/001/633/864/large/il-anisimov-girlwithabow.jpg?1449837008)
 
 ## Vocabulary
 
