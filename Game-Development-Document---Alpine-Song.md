@@ -28,6 +28,7 @@ Low Poly, flat color blocks
 
 
 ### Reference Art
+The following is a sampling of the color, shape language, and style that we are looking for.
 ![image reference for art style, asymmetrical structures, chunky shapes, flat textures](https://i.pinimg.com/564x/d2/3a/d5/d23ad5b588d6150907b503911ec0f535.jpg)
 ![art samples from phoenix-feng](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1326dc40-0d9b-485c-9eb8-38ec93101cc4/d42f9fs-1104543f-c148-4a00-9ac7-d6fcd51bc7da.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvMTMyNmRjNDAtMGQ5Yi00ODVjLTllYjgtMzhlYzkzMTAxY2M0XC9kNDJmOWZzLTExMDQ1NDNmLWMxNDgtNGEwMC05YWM3LWQ2ZmNkNTFiYzdkYS5qcGcifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.qIaqpUiEPwF9nhQzIGqiO2wi5r5JQNY0kXFQAWUk3zU)
 ![art sampled from Il Anisimov](https://cdna.artstation.com/p/assets/images/images/001/633/864/large/il-anisimov-girlwithabow.jpg?1449837008)
@@ -176,13 +177,13 @@ There are certain fantastical, fairy/folktale-like elements to this game that ad
 
 * Uncle Otto - Uncle Otto is your grandfather's brother. He's raised these cattle since he was a boy. His - your - family have lived in this mountain valley for countless generations. It's the only life he knows. He worships the old gods, or at least reveres them enough to fear them, as do most of the villagers. He's a kind man, if a little stuck in his ways, and he has an excellent sense of humor.
 
-* The Shepherd Boy  - 
+* The Shepherd Boy  - A few years ago, the Shepherd Boy took over for his father up at the summer pasture. His father, down in the valley, runs a small restaurant and inn. He's a carefree lad, but that doesn't stop him from being careful and protective of his flock. He has in his employ, several herd dogs. This year, one of his dogs had puppies and he intends to give one of them to the Milk Maid for use with her small herd.
 
-* The Weaver - 
+* The Weaver - An aging woman whom some people could refer to as a crone, is a woman with energy and whit of her younger years. Time has not slowed her down and she intends to remind everyone. She's a favorite of the Milk Maid, who has always enjoyed her company.
 
-* The Woodsman - 
+* The Woodsman - Slightly past his prime, The Woodsman has never minded being on his own. He lives on the edge of the wood at the mouth of the valley. There he tends the woods, hunting and trapping and polliarding trees. He takes his time to butcher meet for the settlement, and can be hired to tan skins of a variety of animals. Quiet and contemplative, he's not bad company, and he may surprise you with a story if you bring him some fresh berries.
 
-* The Millers - 
+* The Millers - Inseparable since birth, this brother and sister have run the water mill since childhood - helping their mother at first and then taking over the maintenance of it themselves. They do have families that mainly stay in the lower village, but on occasion one of their teen-aged children may come clambering up the hill looking for one of them.
 
 * The Farmer - 
 
