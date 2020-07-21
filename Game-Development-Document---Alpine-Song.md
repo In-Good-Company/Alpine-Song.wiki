@@ -185,11 +185,11 @@ There are certain fantastical, fairy/folktale-like elements to this game that ad
 
 * The Millers - Inseparable since birth, this brother and sister have run the water mill since childhood - helping their mother at first and then taking over the maintenance of it themselves. They do have families that mainly stay in the lower village, but on occasion one of their teen-aged children may come clambering up the hill looking for one of them.
 
-* The Farmer - 
+* The Farmer - The Farmer is an abundantly friendly man with an over-sized mustache which he takes great pride in. He has a loving wife and daughter which he will talk about at length. 
 
-* The Farmer's Daughter - 
+* The Farmer's Daughter - A little younger than the Shepherd Boy, the Farmer's Daughter is more likely to get in the way than to help. But if you're patient with her she will love you forever and, like a crow, may bring you shiny things.
 
-* The Farmer's Wife - 
+* The Farmer's Wife - A plump, tolerant woman, she never fails to help those in need. Her work ethic precedes and more often than not she can lift more than the men. She is also expecting a child. 
 
 * The Forest Folk - Small spirit creatures. They come in a variety of forms and range from helpful to tricksey, but they do no one great harm. Treat them with kindness and reverence and you may make an unlikely friend.
 
