@@ -93,7 +93,11 @@ You call your dog, and (armed with your bundle) you go down the Valley and to th
 
 You get to the Woodsman and talk to him. He is excited to see you, but seems very formal (animation notes). He hands you a bundle. You gain 2 new abilities: **Make Fire** and **Set Up Fence**. He then leads you to his cow. 
 
-His cow is very sweet, but also stubborn. She does not like moving unless she is already moving, in a herd, or incentive with (so we're going to have to come up with an incentive - positive and negative). You gain 1 new ability: **Offer Food**. Dog gains 1 command: **Direct**. (I'm thinking that actions/opportunities should pop up above objects/things you can interact with. Dog commands will pop up above the dog - you can click on them and they'll lead to a command wheel with options). 
+His cow is very sweet, but also stubborn. She does not like moving unless she is already moving, in a herd, or incentive with (so we're going to have to come up with an incentive - positive and negative). You gain 1 new ability: **Offer Food**. Dog gains 1 command: **Direct**. 
+
+THEYAH, START WORKING HERE
+
+(I'm thinking that actions/opportunities should pop up above objects/things you can interact with. Dog commands will pop up above the dog - you can click on them and they'll lead to a command wheel with options). 
 
 You lead the cow back to your herd.
 
