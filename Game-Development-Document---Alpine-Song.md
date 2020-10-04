@@ -197,7 +197,7 @@ There are certain fantastical, fairy/folktale-like elements to this game that ad
 
 * The Forest Folk - Small spirit creatures. They come in a variety of forms and range from helpful to tricksey, but they do no one great harm. Treat them with kindness and reverence and you may make an unlikely friend.
 
-* The Winter's Hunt - A great snow storm precedes them, a council of winter-gods that roam the roads from the onset of the first snow to midwinter. The only thing any man can tell is: When the snow falls, keep clear of the roads.
+* The Winter's Hunt - A great snow storm precedes them, a council of winter-gods that roam the roads from the onset of the first snow to midwinter. This council consists of the Frosf Demon, the Winter Queen (often referred to as the Winter Witch) and the Young Huntress. The only thing any man can tell is: When the snow falls, keep clear of the roads.
 
 # [Technical](https://github.com/In-Good-Company/Alpine-Song/wiki/Technical) 
 
