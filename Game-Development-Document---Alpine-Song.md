@@ -183,11 +183,11 @@ There are certain fantastical, fairy/folktale-like elements to this game that ad
 
 * The Shepherd Boy  - A few years ago, the Shepherd Boy took over for his father up at the summer pasture. His father, down in the valley, runs a small restaurant and inn. He's a carefree lad, but that doesn't stop him from being careful and protective of his flock. He has in his employ, several herd dogs. This year, one of his dogs had puppies and he intends to give one of them to the Milk Maid for use with her small herd.
 
-* The Weaver - An aging woman whom some people could refer to as a crone, is a woman with energy and whit of her younger years. Time has not slowed her down and she intends to remind everyone. She's a favorite of the Milk Maid, who has always enjoyed her company.
+* The Weaver - An young woman whom some people could refer to as a wise woman, is a woman with energy and whit. She's a favorite of the Milk Maid, who has always enjoyed her company.
 
 * The Woodsman - Slightly past his prime, The Woodsman has never minded being on his own. He lives on the edge of the wood at the mouth of the valley. There he tends the woods, hunting and trapping and polliarding trees. He takes his time to butcher meet for the settlement, and can be hired to tan skins of a variety of animals. Quiet and contemplative, he's not bad company, and he may surprise you with a story if you bring him some fresh berries.
 
-* The Millers - Inseparable since birth, this brother and sister have run the water mill since childhood - helping their mother at first and then taking over the maintenance of it themselves. They do have families that mainly stay in the lower village, but on occasion one of their teen-aged children may come clambering up the hill looking for one of them.
+* The Miller and her Wife - This inseperable couple run have helped run water mill since the were young- helping the Miller's mother at first and then taking over the maintenance of it themselves. They do have a cottage in the lower village, which is kept up by their adopted children, most older with families of their own. On occasion one of their teen-aged children may come clambering up the hill looking for one of them.
 
 * The Farmer - The Farmer is an abundantly friendly man with an over-sized mustache which he takes great pride in. He has a loving wife and daughter which he will talk about at length. 
 
